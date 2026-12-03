@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-04T05:09+07:00",
+ "dibuat": "2026-12-04T05:19+07:00",
  "tanggal": "04 December 2026",
  "bagian": {
   "sumbar": [
@@ -36,6 +36,11 @@
   ],
   "nasional": [
    {
+    "judul": "\"Meja Tanpa Laci\", film terobosan nyata di tubuh Polri",
+    "link": "https://www.antaranews.com/berita/5897759/meja-tanpa-laci-film-terobosan-nyata-di-tubuh-polri",
+    "sumber": "Antara"
+   },
+   {
     "judul": "Berita Terkini Harian listyo sigit tersangka Terbaru Hari Ini (9)",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVaGNiWEx2SENCWk5kUnV3N3BybzREQXl3RzBQSXNBd3RFYkRuZDNvT0FBR0IzcU8ySG9IOFNNZzhWdElRbDFfR01nTDF5MGZBdXJfaGFORjBoTlRVcTFLR2poRk9IeWM?oc=5",
     "sumber": "Kompas.com"
@@ -54,11 +59,6 @@
     "judul": "Berita Terkini Harian Tambang Ilegal Terbaru Hari Ini (62)",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mcUxtV0FGa3BSZDNWdkQ2MDhlLTVFejZlbHdZc19lNkRVdUQxaEtTZTlIbUVodjM2clpKLUN0eUlySlVBU294YVRUYldlbWNuUm5Yd1JtcS1PWXFOV2c?oc=5",
     "sumber": "Kompas.com"
-   },
-   {
-    "judul": "Berita Terkini Harian Iphone Duo Terbaru Hari Ini (3)",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYd1BQb3h2VE1SMDB0LUl2Y3Z5ZG5CMzY3ZkYyMzZqZHlOZHB2bFNNZVphQlRpRVhYUnNYdTRwVXRSVnFrb2RLcWtNd2ZvazJSNmtUeEZEQQ?oc=5",
-    "sumber": "Kompas.com"
    }
   ],
   "internasional": [
@@ -73,9 +73,9 @@
     "sumber": "Antara"
    },
    {
-    "judul": "Prabowo Bakal Bangun 5 Kota Baru, Habiskan Duit 50 Miliar Dolar AS",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVFZnV1hTb01EbTVsYW9rR192NWxJTHpmSjZ0Q0I4elRpdDBmQUR5TmtlQVVBOWlPS2JsMndTNHRQOFlBRkZndHFWMTh0RTFnbl9haXJaYXh4eUtIYXloTGU0SldrekNETTdkM3J1V3FPQVMwa0FidF9pYTZHQ1Ywa0cyeWt3ZVgyTEI0SkhIVmxFaWNUeEFZbzVVc2lhclk0ZEo3eWVKejlGc0lKN3fSAbMBQVVfeXFMTU9ZOE1JUGpxOEY0bGNCQko4R29OSkVyVEtDNlB6UWwyMXpESVgyWlN2VVFqUC02dHlzVUJPY0g0S1p5SmVTZE9xbnNVZ1Y0VGl0ZktNN0hXSHdrazFmSEcwTmhqTW52dXNCYmF3N3IxV1MtWDh3Smx5eGtWQXJXdTRkSFhnSWZnMG5XOV9oS2R3VXg2N0gwRlpiLU9HbDF6N0Y5T2RzVHpXVUpWVWFlRXpEblk?oc=5",
-    "sumber": "detikcom"
+    "judul": "Perjalanan UMKM Mercon Merah Putih Menembus Pasar Malaysia",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSE1Zbl9YWDZCTjZsQkJGbFVNcDduX3RIOTNSelYzZmxHN0VybU5oakpSa2NneHZfN05YWk5Rd3NMNjFzMjBvQ0RLZXFVa1QxRklvM1BIeUdEMnhza0NkcGhJRThNZWZWQkVkS0RmNTVUUzVPc0ZpM1duUUU4LXBNQXBmZTJTbUdrRDVURlc2dzVzTEsyQnpJdVBzQl9RZmx6RDZnZE1kQ2dabmhWc0E?oc=5",
+    "sumber": "Kompas.com"
    },
    {
     "judul": "Banjir Rendam 20.000 Tenda di Gaza, Wabah Meningitis Mengintai di Tengah Musim Dingin",
@@ -83,14 +83,14 @@
     "sumber": "Tribunnews.com"
    },
    {
-    "judul": "Menlu Rubio: AS Tak Ingin Tepi Barat Jadi Titik Panas Baru di Timteng",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS05TS3FZNkZSa2lFWW16bHQ4OGxEbHBUdnFLX2NVVnpkcDY1SUU2RUUwT2w5YUVBY2lwWl8tdEgtNU5JVnVQUUlQdWNxcW5FckQzdGpWYjF3cTFHa1J1OTVZN0tETmtVRExiUm9vUEsteEswaW5qaVMxT2RNWGlvTmw5TlNkNnM4UnkyeHFIbk5WNjBlX1lKWUo1MHlXek90T3BPdGc0MTBpdk5aRElaSnlDYk95REhTOV8wZWpKMjZ0WWpCdTJwR29XSU1zdTU3d254NQ?oc=5",
-    "sumber": "CNN Indonesia"
+    "judul": "Peringatkan Israel, Marco Rubio: AS Tak Ingin Tepi Barat Jadi Medan Konflik Baru di Timur Tengah",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHdqVnJUMDBWTjAtMllnNUg1NVQ3T3ZtbmxGUnk3bUg2QTRIZy0xQUp6SkVwRHh1SFBSVEJJZ2RRaHdZbUJTMVB0d2l2VGV2OGhOVERFMW1HbGFhUlBManA5Wk9RODY5MXlTTExuUHhtVldrWE53bW0yM2laNUNuSXhtN3F4eDFzRnZSc0pIRzY0QVpOZjdrRGMtMU8xN0xZRHItSlNyRlhPTXpzTk9lNFh5NlVvZUFtc09GbGppZ09sS1VGbXgwMlVhQ0xzalFEbnR2VzVZM1NHODg?oc=5",
+    "sumber": "Tribunnews.com"
    }
   ]
  },
  "status": {
-  "Google News (nasional)": "ok, 30 berita",
+  "Google News (nasional)": "ok, 29 berita",
   "Google News (internasional)": "ok, 11 berita",
   "Antara (nasional)": "ok, 40 berita",
   "Antara (internasional)": "kosong: feed terbaca tapi tidak ada berita baru",
