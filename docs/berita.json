@@ -1,8 +1,13 @@
 {
- "dibuat": "2026-12-05T11:28+07:00",
+ "dibuat": "2026-12-05T11:44+07:00",
  "tanggal": "05 December 2026",
  "bagian": {
   "sumbar": [
+   {
+    "judul": "Irsyad Syafar Ajak Mahasiswa UNP Kritis dan Peduli terhadap Tata Kelola Keuangan Daerah",
+    "link": "https://sumbar.pks.id/2026/12/05/irsyad-syafar-ajak-mahasiswa-unp-kritis-dan-peduli-terhadap-tata-kelola-keuangan-daerah/",
+    "sumber": "PKS Sumbar"
+   },
    {
     "judul": "Syofian Hendri Dorong Peningkatan Kompetensi 210 Guru PAI untuk Perkuat Pendidikan Karakter di Sumbar",
     "link": "https://sumbar.pks.id/2026/12/05/syofian-hendri-dorong-peningkatan-kompetensi-210-guru-pai-untuk-perkuat-pendidikan-karakter-di-sumbar/",
@@ -11,11 +16,6 @@
    {
     "judul": "Warga Andalas Rasakan Manfaat Bantuan PDRP Aspirasi Ketua DPRD Sumbar Muhidi",
     "link": "https://sumbar.pks.id/2026/12/04/warga-andalas-rasakan-manfaat-bantuan-pdrp-aspirasi-ketua-dprd-sumbar-muhidi/",
-    "sumber": "PKS Sumbar"
-   },
-   {
-    "judul": "Bupati Agam Benni Warlis Terima Penghargaan Khusus Capaian Stop Buang Air Besar Sembarangan",
-    "link": "https://sumbar.pks.id/2026/12/04/bupati-agam-benni-warlis-terima-penghargaan-khusus-capaian-stop-buang-air-besar-sembarangan/",
     "sumber": "PKS Sumbar"
    },
    {
@@ -36,32 +36,37 @@
   ],
   "nasional": [
    {
-    "judul": "Jokowi Bantah Terlibat Kasus Penyadapan dan Makar",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMWFvX1RXQmhwYVI2dnA1MmZfcXJLbDk0czlZYzV4dFJHZWh1RndROW9NeUZRSUpqWEpsamVRUXg5R0pDaWVDamZ5R0JPUnpjRU1YM2JsaERYNl8tbDYzdjlrVDkyMjVyZndkcXBHVzBmcVg5WEZPQVZGTTZMbk82WHVYUlotQkZPV0VudlR3Zw?oc=5",
-    "sumber": "Kompas.com, Tempo.co"
+    "judul": "IDI kemukakan perlunya integrasi layanan skrining HIV ke Program CKG",
+    "link": "https://www.antaranews.com/berita/5900323/idi-kemukakan-perlunya-integrasi-layanan-skrining-hiv-ke-program-ckg",
+    "sumber": "Antara, CaraPandang"
    },
    {
-    "judul": "Bakom ajak masyarakat perangi hoaks pemicu konflik",
-    "link": "https://www.antaranews.com/berita/5900451/bakom-ajak-masyarakat-perangi-hoaks-pemicu-konflik",
+    "judul": "Pernyataan Lengkap Jokowi Tepis Terlibat Penyadapan dan Makar",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFLUnRyN1NfVmxPa2JUS1pXUHdGRVdPVm43T0M4QTFTbnNCMWMwZ3c1dnZoRFlMZVJHX2Q3NTlUekFLNVVuT3ZUdG9FSGlBOElpN01CRFdUUy0wdllLbUoxbEhlWUpMYnk5UTFPb0VrS0tOWk51TENqWlhERmVsWFNPZXQ1WTJJdEZpLVUwOU5Ub0Z3Ql9kS1NqRk9iQ1pQYWpXQ3owT0o3ZUNVekN4dWxkZVlFaEdNcXhCVEFBbm8?oc=5",
+    "sumber": "Kompas.com, Tribunnews.com"
+   },
+   {
+    "judul": "Akulaku Finance-PaninBank bermitra perluas akses pembiayaan masyarakat",
+    "link": "https://www.antaranews.com/berita/5900475/akulaku-finance-paninbank-bermitra-perluas-akses-pembiayaan-masyarakat",
     "sumber": "Antara"
    },
    {
-    "judul": "Kemenkes perkuat layanan inklusif lewat CKG bagi anak disabilitas",
-    "link": "https://www.antaranews.com/berita/5900447/kemenkes-perkuat-layanan-inklusif-lewat-ckg-bagi-anak-disabilitas",
+    "judul": "Berawal dari Purwokerto Hingga Bawa UMKM Go Global: 131 Tahun BRI Konsisten Sejahterakan Rakyat",
+    "link": "https://www.antaranews.com/berita/5900471/berawal-dari-purwokerto-hingga-bawa-umkm-go-global-131-tahun-bri-konsisten-sejahterakan-rakyat",
     "sumber": "Antara"
    },
    {
-    "judul": "Gubernur Jateng raih \"Governance Excellence Award 2026\"",
-    "link": "https://www.antaranews.com/berita/5900443/gubernur-jateng-raih-governance-excellence-award-2026",
-    "sumber": "Antara"
-   },
-   {
-    "judul": "680 Mahasiswa Terima Beasiswa Pertamina 2026, Jangkau 23 Provinsi dari Aceh hingga Papua",
-    "link": "https://www.antaranews.com/berita/5900439/680-mahasiswa-terima-beasiswa-pertamina-2026-jangkau-23-provinsi-dari-aceh-hingga-papua",
+    "judul": "Pembuat cip TSMC tambah investasi untuk pabrik di Arizona",
+    "link": "https://www.antaranews.com/berita/5900467/pembuat-cip-tsmc-tambah-investasi-untuk-pabrik-di-arizona",
     "sumber": "Antara"
    }
   ],
   "internasional": [
+   {
+    "judul": "KBRI Beijing upayakan pengakuan timbal balik sertifikat kerja RI-China",
+    "link": "https://www.antaranews.com/berita/5900459/kbri-beijing-upayakan-pengakuan-timbal-balik-sertifikat-kerja-ri-china",
+    "sumber": "Antara"
+   },
    {
     "judul": "CAIR catat 70 insiden terhadap masjid di AS sepanjang 2026",
     "link": "https://www.antaranews.com/berita/5900383/cair-catat-70-insiden-terhadap-masjid-di-as-sepanjang-2026",
@@ -76,11 +81,6 @@
     "judul": "Kremlin: Menlu Lavrov pimpin delegasi Rusia untuk KTT G20 di Miami, AS",
     "link": "https://www.antaranews.com/berita/5900347/kremlin-menlu-lavrov-pimpin-delegasi-rusia-untuk-ktt-g20-di-miami-as",
     "sumber": "Antara"
-   },
-   {
-    "judul": "Saking Ngerinya, Bom Ini Dilarang Dijual untuk Perang",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1pWSFRicXFVNWpkWVdDemYzbUFaN3Z1V2x1V2k2ZVpkUVdCUlBGZjVzakp5bnViNmRRMmZZb3JIZHp1WjlZNV9Kb01YbEpLMTlkQjRJWHBzS0dLaC1nbndMRm1qQUFia3ZCLTJBN01HVnlhQVVPUUVVZzBXWWdpMTVRZllJM29yQWFJTGJBWUdjV1dqY3FN0gGcAUFVX3lxTE5lUy1QSkFfaTdwNkluNUQ1UTAzXzY0My1hWW80UjhvZ0toUG14OC1rdU85SWdURGNHS0g2cUE4SEVBZHo5Tk03ZTY2OVRMSk45UDI0WXdxOFEwTnZESU5pdmUzZVREODRvckg3aWpJS2l3dDVGT2I4M2J1cHM4T1ZRM1JfcWV1ODh0MDZSQVpoS1pYYUpOLWRpRFdlTA?oc=5",
-    "sumber": "detikNews"
    },
    {
     "judul": "Tepi Barat Milik Palestina, Kenapa Diduduki Israel dengan Kekerasan?",
@@ -99,7 +99,7 @@
   "Tempo (nasional)": "ok via Google News, 40 berita (feed asli: gagal: HTTPError)",
   "Detik (nasional)": "ok via Google News, 40 berita (feed asli: gagal: ConnectionError)",
   "Penting Banget (nasional)": "kosong: feed terbaca tapi tidak ada berita baru",
-  "PKS Sumbar (sumbar)": "ok, 5 berita",
+  "PKS Sumbar (sumbar)": "ok, 6 berita",
   "Sipp Sumbar (sumbar)": "ok, 2 berita",
   "Babarito (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
   "Antara Sumbar (sumbar)": "ok, 20 berita",
