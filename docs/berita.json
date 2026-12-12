@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-12T19:21+07:00",
+ "dibuat": "2026-12-12T19:29+07:00",
  "tanggal": "12 December 2026",
  "bagian": {
   "sumbar": [
@@ -51,14 +51,14 @@
     "sumber": "Kompas.com, Tribunnews.com"
    },
    {
+    "judul": "Sekolah Rakyat di Natuna mulai dibangun perluas akses pendidikan",
+    "link": "https://www.antaranews.com/berita/5917451/sekolah-rakyat-di-natuna-mulai-dibangun-perluas-akses-pendidikan",
+    "sumber": "Antara"
+   },
+   {
     "judul": "Polisi Bongkar Peredaran Uang Dolar Palsu di Kebayoran Baru",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzd3c0t5WnU4NUNZdEtjN01CZEVLRFZYT2pEM2dmUkYyQ01fRkhBQnIySElFU1pubkRYQXM2MU5pamgyWHFBcHpWVHREcVd0NTc1a1ZNeGt5amtuOS1GMGFsNGRZVi1EdDJmTE12NXVqamZXWE8zM2NrOXotdUVWVlZXbkplLWlTb1NNTDhWNmhfZUE0ZzlQbHZB?oc=5",
     "sumber": "Tempo.co"
-   },
-   {
-    "judul": "Dapur Rumah Warga di Sukaraja Bogor Ambruk Diterjang Angin Kencang, Penghuni Terluka",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZmk5UkZqZ0RFbk00ZGkxUUhpOXZ0Z2piQXk0UzVVSlFTdFRsNDQyaWJNdjhuMlFwTGcwZEpxNEJTSDFqMzJRTkJaYThDaF9lTkdMM0l4a1gzZ3dFZy1QMHZpS3JuSkNjTHRhT1I3Si1HRmhya0V5cHJPcUF3bVlSalQxOGYzZzhUZGVzUzJXUEFJcUp1U00wZ1lLNFhVdmp3N2x4UFNnNHFvVTZFaXJ6T2I1NWFjbFlBakJGTVNTc1ZvUEMtOHNZUA?oc=5",
-    "sumber": "Kompas.com"
    }
   ],
   "internasional": [
@@ -90,8 +90,8 @@
   ]
  },
  "status": {
-  "Google News (nasional)": "ok, 32 berita",
-  "Google News (internasional)": "gagal: HTTPError",
+  "Google News (nasional)": "ok, 34 berita",
+  "Google News (internasional)": "ok, 10 berita",
   "Antara (nasional)": "ok, 40 berita",
   "Antara (internasional)": "kosong: feed terbaca tapi tidak ada berita baru",
   "Kompas (nasional)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
@@ -103,7 +103,7 @@
   "Sipp Sumbar (sumbar)": "ok, 3 berita",
   "Babarito (sumbar)": "ok, 1 berita",
   "Antara Sumbar (sumbar)": "ok, 20 berita",
-  "Padang Ekspres (sumbar)": "ok via Google News, 20 berita (feed asli: gagal: HTTPError)",
+  "Padang Ekspres (sumbar)": "ok via Google News, 22 berita (feed asli: gagal: HTTPError)",
   "Tribun Padang (sumbar)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
   "Sumbarkita (sumbar)": "ok, 10 berita"
  }
