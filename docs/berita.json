@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-17T10:18+07:00",
+ "dibuat": "2026-12-17T10:33+07:00",
  "tanggal": "17 December 2026",
  "bagian": {
   "sumbar": [
@@ -29,36 +29,36 @@
     "sumber": "Padang Ekspres, Tribunpadang.com"
    },
    {
-    "judul": "Wali Kota Bukittinggi Lantik Pejabat Pengawas hingga Fungsional, Tekankan Kinerja dan Profesionalisme",
-    "link": "https://sumbarkita.id/wali-kota-bukittinggi-lantik-pejabat-pengawas-hingga-fungsional-tekankan-kinerja-dan-profesionalisme/",
-    "sumber": "Sumbarkita"
+    "judul": "KAI Divre II Sumbar siapkan 159.336 tempat duduk selama Angkutan Nataru 2026/2027",
+    "link": "https://sumbar.antaranews.com/berita/796052/kai-divre-ii-sumbar-siapkan-159336-tempat-duduk-selama-angkutan-nataru-20262027",
+    "sumber": "Antara Sumbar"
    }
   ],
   "nasional": [
    {
-    "judul": "Gus Ipul: Lulusan Sekolah Rakyat Setara Sekolah Umum",
-    "link": "https://www.antaranews.com/berita/5925026/gus-ipul-lulusan-sekolah-rakyat-setara-sekolah-umum",
-    "sumber": "Antara, Detik"
+    "judul": "Inggris berlakukan pungutan wajib 150 poundsterling untuk bantu BBC",
+    "link": "https://www.antaranews.com/berita/5925059/inggris-berlakukan-pungutan-wajib-150-poundsterling-untuk-bantu-bbc",
+    "sumber": "Antara"
    },
    {
-    "judul": "Polda Metro Dukung Program Bedah Rumah dan Peresmian Balai Warga di Jakpus",
-    "link": "https://news.detik.com/berita/d-8801749/polda-metro-dukung-program-bedah-rumah-dan-peresmian-balai-warga-di-jakpus",
-    "sumber": "Antara, Detik"
+    "judul": "OJK cabut izin BPR Bara Ujungberung usai pengurus gagal sehatkan bank",
+    "link": "https://www.antaranews.com/berita/5925056/ojk-cabut-izin-bpr-bara-ujungberung-usai-pengurus-gagal-sehatkan-bank",
+    "sumber": "Antara"
    },
    {
-    "judul": "Adly Fairuz Ngaku Bisa Urus Hapus DPO Maboy, Ternyata Tak Kenal Pejabat BNN",
-    "link": "https://news.detik.com/berita/d-8801689/adly-fairuz-ngaku-bisa-urus-hapus-dpo-maboy-ternyata-tak-kenal-pejabat-bnn",
-    "sumber": "Detik, detikNews"
+    "judul": "Gubernur Andra: Pemprov Banten salurkan bansos ke 16 ribu selama 2026",
+    "link": "https://www.antaranews.com/berita/5925053/gubernur-andra-pemprov-banten-salurkan-bansos-ke-16-ribu-selama-2026",
+    "sumber": "Antara"
    },
    {
-    "judul": "Titik Banjir Jakarta Meluas Jadi 79 RT Pagi Ini, Tinggi Air Capai 2 Meter",
-    "link": "https://news.detik.com/berita/d-8801634/titik-banjir-jakarta-meluas-jadi-79-rt-pagi-ini-tinggi-air-capai-2-meter",
-    "sumber": "Detik, detikNews"
+    "judul": "Gubernur NTB: Museum Sade perkaya pengalaman wisata budaya di Lombok",
+    "link": "https://www.antaranews.com/berita/5925050/gubernur-ntb-museum-sade-perkaya-pengalaman-wisata-budaya-di-lombok",
+    "sumber": "Antara"
    },
    {
-    "judul": "Kowani Kubu Nanie Ungkap Alasan Polisikan Yenny Wahid Terkait Perusakan",
-    "link": "https://news.detik.com/berita/d-8801630/kowani-kubu-nanie-ungkap-alasan-polisikan-yenny-wahid-terkait-perusakan",
-    "sumber": "Detik, detikNews"
+    "judul": "COO Epic Games Nilai AI Bisa Buat Game Selevel GTA 6",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJN2RZbnBVWGNXTW9jOVgtRlRaaUNGMEJlWWtqdExlNFJCNjRwaEJkcmozMVBQQVhGMkhzMGpzWjdwS1JzeGJqMFBNLTJmZXFEMW1BUm51a2R5dw?oc=5",
+    "sumber": "cwibc.co.id"
    }
   ],
   "internasional": [
@@ -91,13 +91,13 @@
  },
  "status": {
   "Google News (nasional)": "ok, 37 berita",
-  "Google News (internasional)": "ok, 24 berita",
+  "Google News (internasional)": "ok, 22 berita",
   "Antara (nasional)": "ok, 40 berita",
   "Antara (internasional)": "kosong: feed terbaca tapi tidak ada berita baru",
-  "Kompas (nasional)": "ok via Google News, 40 berita (feed asli: gagal: HTTPError)",
+  "Kompas (nasional)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
   "Tribunnews (nasional)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
   "Tempo (nasional)": "ok via Google News, 40 berita (feed asli: gagal: HTTPError)",
-  "Detik (nasional)": "ok, 40 berita",
+  "Detik (nasional)": "ok via Google News, 40 berita (feed asli: gagal: ConnectionError)",
   "Penting Banget (nasional)": "kosong: feed terbaca tapi tidak ada berita baru",
   "PKS Sumbar (sumbar)": "ok, 8 berita",
   "Sipp Sumbar (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
