@@ -1,23 +1,8 @@
 {
- "dibuat": "2026-12-20T08:25+07:00",
+ "dibuat": "2026-12-20T08:59+07:00",
  "tanggal": "20 December 2026",
  "bagian": {
   "sumbar": [
-   {
-    "judul": "Mahyeldi Bawa Sumbar Melonjak ke Peringkat 6 Nasional Pelayanan Publik",
-    "link": "https://sumbar.pks.id/2026/12/20/mahyeldi-bawa-sumbar-melonjak-ke-peringkat-6-nasional-pelayanan-publik/",
-    "sumber": "PKS Sumbar"
-   },
-   {
-    "judul": "Mahyeldi Raih Dua Penghargaan Nasional sebagai Pembina BUMD Terbaik 2026",
-    "link": "https://sumbar.pks.id/2026/12/19/mahyeldi-raih-dua-penghargaan-nasional-sebagai-pembina-bumd-terbaik-2026/",
-    "sumber": "PKS Sumbar"
-   },
-   {
-    "judul": "Gebyar RKI Sumbar 2026 Sukses Angkat Tema Ibu Bahagia, Beri 4 RKI Award dan Apresiasi Ayah Bercerita",
-    "link": "https://sumbar.pks.id/2026/12/19/gebyar-rki-sumbar-2026-sukses-angkat-tema-ibu-bahagia-beri-4-rki-award-dan-apresiasi-ayah-bercerita/",
-    "sumber": "PKS Sumbar"
-   },
    {
     "judul": "Bencana di Limapuluh Kota Meluas, BPBD Sumbar Bantu Satu Ton Beras",
     "link": "https://sumbar.antaranews.com/berita/796478/bencana-di-limapuluh-kota-meluas-bpbd-sumbar-bantu-satu-ton-beras",
@@ -29,39 +14,59 @@
     "sumber": "Padang Ekspres, Sumbarkita"
    },
    {
+    "judul": "Banjir dan Longsor Landa Solok Selatan, Evakuasi Warga Masih Berlanjut",
+    "link": "https://sumbarkita.id/banjir-dan-longsor-landa-solok-selatan-evakuasi-warga-masih-berlanjut/",
+    "sumber": "Sumbarkita"
+   },
+   {
     "judul": "Banjir Rendam 2 Lokasi di Lima Puluh Kota, 19 Warga Dievakuasi, Termasuk Balita dan Lansia",
     "link": "https://sumbarkita.id/banjir-rendam-2-lokasi-di-lima-puluh-kota-19-warga-dievakuasi-termasuk-balita-dan-lansia/",
     "sumber": "Sumbarkita"
+   },
+   {
+    "judul": "Juventus tutup 2026 dengan kalahkan Roma 3-0 di Stadion Olimpico",
+    "link": "https://sumbar.antaranews.com/berita/796481/juventus-tutup-2026-dengan-kalahkan-roma-3-0-di-stadion-olimpico",
+    "sumber": "Antara Sumbar"
+   },
+   {
+    "judul": "Prakiraan Cuaca Sumbar Minggu Ini, Tujuh Kota Berpotensi Hujan",
+    "link": "https://padang.tribunnews.com/sumatera-barat/181856/prakiraan-cuaca-sumbar-minggu-ini-tujuh-kota-berpotensi-hujan",
+    "sumber": "Tribun Padang"
    }
   ],
   "nasional": [
    {
-    "judul": "Sejumlah makanan bantu kenyangkan perut lebih lama dibanding roti",
-    "link": "https://www.antaranews.com/berita/5929427/sejumlah-makanan-bantu-kenyangkan-perut-lebih-lama-dibanding-roti",
+    "judul": "Bucin ke Pacar di Lapas Bikin Wanita Tambora Jadi Penjual Sabu",
+    "link": "https://news.detik.com/berita/d-8805735/bucin-ke-pacar-di-lapas-bikin-wanita-tambora-jadi-penjual-sabu",
+    "sumber": "Detik, detikNews"
+   },
+   {
+    "judul": "Banjir di Blok M Jaksel Sudah Surut Malam Ini",
+    "link": "https://news.detik.com/berita/d-8805540/banjir-di-blok-m-jaksel-sudah-surut-malam-ini",
+    "sumber": "Detik, detikNews"
+   },
+   {
+    "judul": "Enji Anak Eks Kapolri Belum Ditahan meski Jadi Tersangka Kepemilikan Senpi Ilegal",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaHdhNG5QalhFMXFtTUZ5cUJRaHZjN2hPR0xCREpqdzRsaDFtbG1QOUp1Mm9HS2RvaWRvaHNGYUNtSkwyOHhsYUNpTmJFMS1jOFFsb255RUJhaVZqNkFwV3I5OUM1RkNkcDVBSExpUmw2eFlFTVZLMUFrVnFMYWdSTGVlTTVIdkhWR25DOXFLVWQtdFVxa0tQWnE2UU1kMDBCd08yVFpMUm9seWk4UDJKNUg0Q1N5ZXpyMDhfY2NZVC1xdw?oc=5",
+    "sumber": "CNN Indonesia, Kompas.com"
+   },
+   {
+    "judul": "Raphinha dua gol, Barcelona libas Real Sociedad 3-0",
+    "link": "https://www.antaranews.com/berita/5929442/raphinha-dua-gol-barcelona-libas-real-sociedad-3-0",
     "sumber": "Antara"
    },
    {
-    "judul": "Kemenekraf dorong Banda Aceh kembangkan industri parfum berbasis nilam",
-    "link": "https://www.antaranews.com/berita/5929424/kemenekraf-dorong-banda-aceh-kembangkan-industri-parfum-berbasis-nilam",
+    "judul": "Media: Kebakaran kereta di Jerman lukai tujuh penumpang",
+    "link": "https://www.antaranews.com/berita/5929439/media-kebakaran-kereta-di-jerman-lukai-tujuh-penumpang",
     "sumber": "Antara"
-   },
-   {
-    "judul": "Peluang Membenahi Tata Kelola Industri",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmFJRzZwSDl0bmpYeGpOVUo2M0J3RU5LZDlEckljVXluU1BGY2VxaXplMWYyWDhZUWJNTWNkSHRSa0p0cGJnejhseFhIWVZvLUNDSG1kRDF0aWNvenBGdVowNUZuOS1seHI0NkphcEpKcTFDZXkzZWNoZkVDalVWVlVmNk95bXRKZ1RaUmVJVXhlUQ?oc=5",
-    "sumber": "Tempo.co"
-   },
-   {
-    "judul": "Prabowo tekankan keselamatan rakyat hadapi cuaca ekstrem jelang Nataru",
-    "link": "https://www.antaranews.com/berita/5929421/prabowo-tekankan-keselamatan-rakyat-hadapi-cuaca-ekstrem-jelang-nataru",
-    "sumber": "Antara"
-   },
-   {
-    "judul": "Kadar Leukosit Normal Belum Tentu Bebas dari Usus Buntu, Ini Kata Dokter Bedah",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOGZoaXdOMkptZmRza0pKbEo1SUo5clQxRjF5NlhOa0FtR2hxQjhGVUZlcFFKeGVRUzVJZjBGUnFRMHFoZWU1S2ZOeTdKQ1NfR3h3OHY1MW5hMFoyT2xhWW5lRDhvU0RYWG90aGJPMU9uLUpIMW4xdEVoY0NSQjBLMEdUSDlZM056dGVyLXJjT3lkRFc5OC1LMmljcF9tU1dISUR1cWhMUFEwMV8zeDBZNjhXOUdSWWdJbnc?oc=5",
-    "sumber": "Tribunnews.com"
    }
   ],
   "internasional": [
+   {
+    "judul": "Pakar Ungkap Dugaan AS Persenjatai Milisi Kurdi, Iran Klaim Sita Hampir 500 Senjata",
+    "link": "https://www.tribunnews.com/internasional/7927125/pakar-ungkap-dugaan-as-persenjatai-milisi-kurdi-iran-klaim-sita-hampir-500-senjata",
+    "sumber": "Tribunnews"
+   },
    {
     "judul": "Risiko dan Peluang Perdagangan Bebas Indonesia-Eropa",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSlFQbHBOMUpmZ1ltQ25qT3pmYzhwcXZNYlBhQVRJS1p3a0R4WF83NDg4S2dfdlhDSzFReWJzTmZSeDhKRlZVemxLaXhCMjN4VjVqa1NidTZ1SVlLd05kZFRoeTEzZXFMUGlyTEhXTDV3Qlp3Q1RVQ2xfNFlGc2F2amFZQkE3aWZLQm5YQnpENFZYNjZs?oc=5",
@@ -71,11 +76,6 @@
     "judul": "Untung-Rugi Indonesia Meneken Perjanjian Dagang dengan Eropa",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzhkREJqb2Y2T0xzTjBPNjVxX0RZMV8xUl9oZ3NNUUxsSk9GT19TSHk5VjJHYjJUcFRRaV9aTFRIbW5hV2JyQlZueXFMc3BLN0VxOWRNLUZFTXdDZkhiTzE0UzN3ZWN1QU1pVlVfb0dodGZOQmdIQ1ZMVU0wS2d0V0lyYS1NX2pQQnpUVjlB?oc=5",
     "sumber": "Tempo.co"
-   },
-   {
-    "judul": "Tren ponsel layar lebar hingga AS larang produksi mobil China",
-    "link": "https://www.antaranews.com/berita/5929418/tren-ponsel-layar-lebar-hingga-as-larang-produksi-mobil-china",
-    "sumber": "Antara"
    },
    {
     "judul": "Solidaritas kemanusiaan Indonesia untuk Palestina",
@@ -90,21 +90,21 @@
   ]
  },
  "status": {
-  "Google News (nasional)": "ok, 26 berita",
+  "Google News (nasional)": "ok, 29 berita",
   "Google News (internasional)": "ok, 15 berita",
   "Antara (nasional)": "ok, 40 berita",
   "Antara (internasional)": "kosong: feed terbaca tapi tidak ada berita baru",
   "Kompas (nasional)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
-  "Tribunnews (nasional)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
+  "Tribunnews (nasional)": "ok, 20 berita",
   "Tempo (nasional)": "ok via Google News, 40 berita (feed asli: gagal: HTTPError)",
-  "Detik (nasional)": "ok via Google News, 40 berita (feed asli: gagal: ConnectionError)",
-  "Penting Banget (nasional)": "kosong: feed terbaca tapi tidak ada berita baru",
-  "PKS Sumbar (sumbar)": "ok, 6 berita",
+  "Detik (nasional)": "ok, 40 berita",
+  "Penting Banget (nasional)": "kosong: feed tidak terbaca",
+  "PKS Sumbar (sumbar)": "kosong: feed tidak terbaca",
   "Sipp Sumbar (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
-  "Babarito (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
+  "Babarito (sumbar)": "kosong: feed tidak terbaca",
   "Antara Sumbar (sumbar)": "ok, 20 berita",
   "Padang Ekspres (sumbar)": "ok via Google News, 40 berita (feed asli: gagal: HTTPError)",
-  "Tribun Padang (sumbar)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
+  "Tribun Padang (sumbar)": "ok, 20 berita",
   "Sumbarkita (sumbar)": "ok, 10 berita"
  }
 }
