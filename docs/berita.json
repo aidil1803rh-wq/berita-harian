@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-25T09:45+07:00",
+ "dibuat": "2026-12-25T10:12+07:00",
  "tanggal": "25 December 2026",
  "bagian": {
   "sumbar": [
@@ -19,6 +19,11 @@
     "sumber": "PKS Sumbar"
    },
    {
+    "judul": "Gempa Magnitudo 3,8 Guncang Mentawai",
+    "link": "https://sumbarkita.id/gempa-magnitudo-38-guncang-kepulauan-mentawai/",
+    "sumber": "Sumbarkita, Tribunpadang.com"
+   },
+   {
     "judul": "PLN dan Pertamina Kembangkan Dua PLTP Berkapasitas 45 MW, Operasi Ditargetkan 2028",
     "link": "https://sumbarkita.id/pln-dan-pertamina-kembangkan-dua-pltp-berkapasitas-45-mw-operasi-ditargetkan-2028/",
     "sumber": "Padang Ekspres, Sumbarkita"
@@ -27,41 +32,41 @@
     "judul": "YBM PLN Salurkan Bantuan Sembako untuk Warga Terdampak Banjir di Talang Maur",
     "link": "https://sumbarkita.id/ybm-pln-salurkan-bantuan-sembako-untuk-warga-terdampak-banjir-di-talang-maur/",
     "sumber": "Padang Ekspres, Sumbarkita"
-   },
-   {
-    "judul": "Jusuf Kalla resmikan Masjid Nur Rahman di kawasan RS Unand",
-    "link": "https://sumbar.antaranews.com/berita/797201/jusuf-kalla-resmikan-masjid-nur-rahman-di-kawasan-rs-unand",
-    "sumber": "Antara Sumbar, Tribunpadang.com"
    }
   ],
   "nasional": [
    {
-    "judul": "Cuaca panas ekstrem sebabkan kerugian Rp58,8 triliun di London",
-    "link": "https://www.antaranews.com/berita/5936825/cuaca-panas-ekstrem-sebabkan-kerugian-rp588-triliun-di-london",
+    "judul": "Transjakarta sediakan bus shuttle gratis saat konser BTS",
+    "link": "https://www.antaranews.com/berita/5936846/transjakarta-sediakan-bus-shuttle-gratis-saat-konser-bts",
     "sumber": "Antara"
    },
    {
-    "judul": "Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam",
-    "link": "https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam",
-    "sumber": "Tempo"
-   },
-   {
-    "judul": "Promo JSM Alfamidi 25-27 Desember 2026, Diskon Minyak Goreng hingga Popok Bayi",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ2ZKakJtS1A1Mm1lT1hvYTFrZUwydlV6SEh5UjdqRXhGaVdrMXgtb3ROdVpfUzNYMlA0ZG5tWXk4OXctWE81R25KTWRxdUdYcWxGN2pXbzZMNkNkVnpmaUJ5UVBJY25LdXVKYk5KQ0gybF9mM1FZcEo2WlFLQ3JVSnNURWtJQ2tCaVhjY1BEOXVCd3BrOElFUl9hN0U2YTBWTjlKRlVNNkgzaEM3MGZsMnVCbzMxak5vRVFoSXVQR2RkeVhhMlZn?oc=5",
-    "sumber": "Kompas.com"
-   },
-   {
-    "judul": "DKI gratiskan wisata dan museum, transportasi umum Rp1 saat Nataru",
-    "link": "https://www.antaranews.com/berita/5936822/dki-gratiskan-wisata-dan-museum-transportasi-umum-rp1-saat-nataru",
+    "judul": "Anggota DPR ajak warga rawat lingkungan untuk cegah bencana",
+    "link": "https://www.antaranews.com/berita/5936843/anggota-dpr-ajak-warga-rawat-lingkungan-untuk-cegah-bencana",
     "sumber": "Antara"
    },
    {
-    "judul": "PLTN terapung ditargetkan beroperasi 2032, Maluku Utara jadi prioritas",
-    "link": "https://www.antaranews.com/berita/5936819/pltn-terapung-ditargetkan-beroperasi-2032-maluku-utara-jadi-prioritas",
+    "judul": "Kemenag Kalsel kunjungi tiga gereja sampaikan salam persaudaraan Natal",
+    "link": "https://www.antaranews.com/berita/5936840/kemenag-kalsel-kunjungi-tiga-gereja-sampaikan-salam-persaudaraan-natal",
+    "sumber": "Antara"
+   },
+   {
+    "judul": "Ditjenpas pindahkan 225 narapidana berisiko tinggi ke Nusakambangan",
+    "link": "https://www.antaranews.com/berita/5936837/ditjenpas-pindahkan-225-narapidana-berisiko-tinggi-ke-nusakambangan",
+    "sumber": "Antara"
+   },
+   {
+    "judul": "Katedral Jakarta beri perhatian khusus untuk anak-anak pada Natal 2026",
+    "link": "https://www.antaranews.com/berita/5936834/katedral-jakarta-beri-perhatian-khusus-untuk-anak-anak-pada-natal-2026",
     "sumber": "Antara"
    }
   ],
   "internasional": [
+   {
+    "judul": "Krisis Kuba disusupi kepentingan bisnis Trump",
+    "link": "https://www.antaranews.com/berita/5936849/krisis-kuba-disusupi-kepentingan-bisnis-trump",
+    "sumber": "Antara"
+   },
    {
     "judul": "Salat Jenazah Berujung Petaka, 12 Orang Tewas",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHY4N0IwTnZwUXhZSWl5MXZZRDhVVWxheklhNGJpMDFuV1RMM2QxLWlQQ21ibXMzQmpMV3JhZXk4NkExbUhYTGtHT01yNGVGM1NyQUg2UFFRU2RXNG5ma2hfRUhqRDQzSTE4d2lUekh4ZzhIU3FnUmROQm45b0xWalZTZHE5SmlNNTBpZWdVRnE5d9IBlwFBVV95cUxQQWZMcmt6WFlhaFBJNm9YTFZObGMxcFVwQ0JKamJqVFBtbWJfLVlpc09nUTdlX1N4eWphQTNWY182ZEM4aXdMenZYWlFJNk1jdXZWTXhVRS1mbmYtbGdONDhlLVhidF9aQk93cEx2TDlxYWNURjFDM1FwRDBRTVl0T3B1S01JQUFRdm81eHhwaXJxeXRpMm1B?oc=5",
@@ -81,11 +86,6 @@
     "judul": "Ekspor Sawit ke Eropa Bebas Pungutan Lewat IEU-CEPA, Segini Kuotanya",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZTlaZlVMUzZBdHcweEVyZEVuSXBrc2ZNWUZCdFNYM1RpalI0OGU2bHpmYkpXbWpkVHcyZFU5TlZVRmdQQmlCNXh5dGVkU3hkT0tLSDM1bURPNU1PWkdEajQyMFZYQkZtOWYwZ04wRmJJR3o2U2t3TWN5SE1tQ3pyWlRnLVJwR3lBYlU3eDVJdUpOUHhDbjY1NHBacU03Z3VBdUx1enRvOHVkQkNsc2I2TnBScnZ6WkZiM1lzeGF0Rlo4c0nSAcgBQVVfeXFMUENEMHZndzhMbE5GZVljemxjSnp6MHNvd2p3Y1ItTGdDaGlvQS1XbzB0VE5WZzhjb3FnS3RSMmJ5ZUdGaUtjNjdpWFBPQ1FZemxkZjVSd2NGa1lhTVgtU3AycWl0NkdHV1Nyb2lUdVdTTjRhTHlUMnZWcS1xTm96bXl3ZkhCUHBDeDhnVng5MHQ1VkpkT2o3elZTUm8xeDdsTVE4TWdhRFpMNFFLQ3RWSW9kMkRJZkJZbXAzeHY1WW95TUVoYlltTjk?oc=5",
     "sumber": "detikFinance"
-   },
-   {
-    "judul": "Rudal S-400 Bagi Indonesia: Bukan Sekadar Soal Akuisisi",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMlhGaGMzRHJORTFoTVY0UkZWRE5MejBuU1JFVXVtN3pWQTVJSVNEWEFUekVIdnZBbzRTQTVIcmFFd1JIdHQxZFVwWlRkcUJ1NXlQc0VzeW9tcHVhZHB4b2cyUDhWdmh2TzhrS2lpcTMtQWhPWm1sOElleEVPNnhUaVpMem53TDdGZHV4aWlINlN4aGZhOXVGcUZ2dEluSXVBcE5EamYtZ3pnTkRTRnUyM09sYkVZZw?oc=5",
-    "sumber": "CNBC Indonesia"
    }
   ]
  },
@@ -103,7 +103,7 @@
   "Sipp Sumbar (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
   "Babarito (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
   "Antara Sumbar (sumbar)": "ok, 20 berita",
-  "Padang Ekspres (sumbar)": "ok via Google News, 23 berita (feed asli: gagal: HTTPError)",
+  "Padang Ekspres (sumbar)": "ok via Google News, 26 berita (feed asli: gagal: HTTPError)",
   "Tribun Padang (sumbar)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
   "Sumbarkita (sumbar)": "ok, 10 berita"
  }
