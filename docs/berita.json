@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-25T10:12+07:00",
+ "dibuat": "2026-12-25T10:24+07:00",
  "tanggal": "25 December 2026",
  "bagian": {
   "sumbar": [
@@ -36,6 +36,21 @@
   ],
   "nasional": [
    {
+    "judul": "Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkuat Persatuan Bangsa",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmhNQ0JMUmJlY3ZlUEpuMGhrNzdSUno0UklUSEhiVUlGNHV6Tl9mWjdUM2lQdmMwMTIwRmFlV1dPNjZiNi1OdVBQRnZvb0JGUjRHMVpOQjl6Z2U1QnhXcXI4VmhpdW1vQS1CMW1XWjhqbmx6N19EQjdhTVVmdW0wNmJqV1VnRDRrY2daOWJDYnprYlJpMWNCT2VDMVNJdF9NeVF0MGo1Y3JuRmlYY2FTWNIBtgFBVV95cUxOUm5JSTRfM090bUFoN1gwN3lDVGpqNjh4ZGlxT1ZSeVhnNXRRNlBac2ItSzF2OWJiODRyNmxqdDBjLVk2LVJzUHY0VzFGU0NMZm5WS01sYlVXTmRQTFBkazJIYUt1OXJ6UDJsVmp2TDJ3ZjBTaUJJN0ZjUDFCeXhEZTNNQi1hbTFlQXlSaHdIRGlydDVQMERBYTVNMHJ4dTNNN0MxTmYzaFFEQUt3Y3NMb1U3NDV2QQ?oc=5",
+    "sumber": "Kompas.com, detikNews"
+   },
+   {
+    "judul": "Anggota DPR: Kebijakan biaya ekspor DSI harus cakup seluruh komoditas",
+    "link": "https://www.antaranews.com/berita/5936855/anggota-dpr-kebijakan-biaya-ekspor-dsi-harus-cakup-seluruh-komoditas",
+    "sumber": "Antara"
+   },
+   {
+    "judul": "Pertamina salurkan donasi Rp1,21 miliar bagi korban gempa di NTT",
+    "link": "https://www.antaranews.com/berita/5936852/pertamina-salurkan-donasi-rp121-miliar-bagi-korban-gempa-di-ntt",
+    "sumber": "Antara"
+   },
+   {
     "judul": "Transjakarta sediakan bus shuttle gratis saat konser BTS",
     "link": "https://www.antaranews.com/berita/5936846/transjakarta-sediakan-bus-shuttle-gratis-saat-konser-bts",
     "sumber": "Antara"
@@ -43,21 +58,6 @@
    {
     "judul": "Anggota DPR ajak warga rawat lingkungan untuk cegah bencana",
     "link": "https://www.antaranews.com/berita/5936843/anggota-dpr-ajak-warga-rawat-lingkungan-untuk-cegah-bencana",
-    "sumber": "Antara"
-   },
-   {
-    "judul": "Kemenag Kalsel kunjungi tiga gereja sampaikan salam persaudaraan Natal",
-    "link": "https://www.antaranews.com/berita/5936840/kemenag-kalsel-kunjungi-tiga-gereja-sampaikan-salam-persaudaraan-natal",
-    "sumber": "Antara"
-   },
-   {
-    "judul": "Ditjenpas pindahkan 225 narapidana berisiko tinggi ke Nusakambangan",
-    "link": "https://www.antaranews.com/berita/5936837/ditjenpas-pindahkan-225-narapidana-berisiko-tinggi-ke-nusakambangan",
-    "sumber": "Antara"
-   },
-   {
-    "judul": "Katedral Jakarta beri perhatian khusus untuk anak-anak pada Natal 2026",
-    "link": "https://www.antaranews.com/berita/5936834/katedral-jakarta-beri-perhatian-khusus-untuk-anak-anak-pada-natal-2026",
     "sumber": "Antara"
    }
   ],
@@ -90,7 +90,7 @@
   ]
  },
  "status": {
-  "Google News (nasional)": "ok, 29 berita",
+  "Google News (nasional)": "ok, 30 berita",
   "Google News (internasional)": "ok, 9 berita",
   "Antara (nasional)": "ok, 40 berita",
   "Antara (internasional)": "kosong: feed terbaca tapi tidak ada berita baru",
@@ -103,7 +103,7 @@
   "Sipp Sumbar (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
   "Babarito (sumbar)": "kosong: feed terbaca tapi tidak ada berita baru",
   "Antara Sumbar (sumbar)": "ok, 20 berita",
-  "Padang Ekspres (sumbar)": "ok via Google News, 26 berita (feed asli: gagal: HTTPError)",
+  "Padang Ekspres (sumbar)": "ok via Google News, 25 berita (feed asli: gagal: HTTPError)",
   "Tribun Padang (sumbar)": "ok via Google News, 40 berita (feed asli: kosong: feed tidak terbaca)",
   "Sumbarkita (sumbar)": "ok, 10 berita"
  }
